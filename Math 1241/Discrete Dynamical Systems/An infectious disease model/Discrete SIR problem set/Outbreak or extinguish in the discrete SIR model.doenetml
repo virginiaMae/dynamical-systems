@@ -133,8 +133,7 @@ Assuming there are at least some sick people (<m>I_t>0</m>), and given that the 
   Right, it is the state variable <m>I</m>.  But in the way we've written the extinguish condition, it is written as <m>I_t</m>.
 </feedback>
 
-<p>If we assume that <m><copy source="ItInBoth" prop="submittedResponse" componentType="math" /> > 0</m>, we can divide both sides of the extinguish condition inequality by <copy source="ItInBoth" componentType="math" prop="submittedResponse" /> and cancel it from both terms.  In this way, the extinguish condition can be simplified to
-<answer>
+<p>If we assume that <m>$ItInBoth.submittedResponse > 0</m>, we can divide both sides of the extinguish condition inequality by <m>$ItInBoth.submittedResponse</m> and cancel it from both terms. In this way, the extinguish condition can be simplified to<answer>
 <award>$extinguish_simplified </award>
 </answer>
 </p>

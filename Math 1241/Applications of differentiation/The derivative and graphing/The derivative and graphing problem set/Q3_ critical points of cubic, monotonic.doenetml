@@ -69,8 +69,7 @@ Doenet-Sync-Hash: 6a031e734720ae43
 
 
 <ul>
-  <setup><group name="group"><copy prop="submittedResponses" source="ansCps" name="ucps" /></group></setup><repeat for="$group" name="fcpMap" valueName="v"><li><m>f($v)=</m> <mathInput /></li></repeat>
-</ul>
+<setup><mathList name="ucps">$ansCps.submittedResponses</mathList></setup><repeat for="$ucps" name="fcpMap" valueName="v"><li><m>f($v)=</m> <mathInput /></li></repeat></ul>
 
 
 

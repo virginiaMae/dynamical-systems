@@ -8,13 +8,13 @@ Doenet-Sync-Hash: 08b5018167f94a16
   
 <p>We'd like to analyze the continuous dynamical system (or differential equation)
 <me>\frac{dv}{dt} = <function variables="v" name="f">v^3-5v^2-8v+12</function>,</me>
-where the function <m>f(v) = <copy source="f" /></m> is graphed below.
+where the function <m>f(v) = $f</m> is graphed below.
 </p>
 
 <graph name="vWithf" size="large" aspectRatio="2" xmin="-4" xmax="8" ymin="-40" ymax="40" fixAxes="true">
   <xLabel><m>v</m></xLabel>
   <yLabel><m>v'</m></yLabel>
-<copy name="f" source="f" stylenumber="2" />
+<function name="fCopy" extend="$f" styleNumber="2" />
 
 </graph>
 

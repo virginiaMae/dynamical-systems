@@ -89,8 +89,7 @@ You can either factor the quadratic or use the quadratic formula.
 <p>Calculate the value of <m>f</m> at the critical points.</p>
 
 <ul>
-  <setup><group name="group"><copy prop="submittedResponses" source="ansCps" name="ucps" /></group></setup><repeat for="$group" name="fcpMap" valueName="v"><li><m>f($v)=</m> <mathInput /></li></repeat>
-</ul>
+<setup><mathList name="ucps">$ansCps.submittedResponses</mathList></setup><repeat for="$ucps" name="fcpMap" valueName="v"><li><m>f($v)=</m> <mathInput /></li></repeat></ul>
 
 
 
@@ -320,16 +319,14 @@ Use the factored form of <m>f(x)</m> given at the beginning.
 
 </graph>
 
-<p>Move the $n_c <copy prop="styleDescriptionWithNoun" source="mapCrits[1][1]" />s to the locations of the critical points.
-  <answer name="ansCpsGraph">
+<p>Move the $n_c $(mapCrits[1][1].styleDescriptionWithNoun)s to the locations of the critical points.  <answer name="ansCpsGraph">
   <award unorderedCompare="true" matchPartial="true"><when>
     <math>$mapCrits[1][1], $mapCrits[2][1]</math> = <math>$point_cp1, $point_cp2</math>
   </when></award>
   </answer>
 </p>
 
-<p>Move the $n_r <copy prop="styleDescriptionWithNoun" source="mapZeros[1][1]" />s to the locations of the roots.
-  <answer name="ansRootsGraph">
+<p>Move the $n_r $(mapZeros[1][1].styleDescriptionWithNoun)s to the locations of the roots.  <answer name="ansRootsGraph">
   <award unorderedCompare="true" matchPartial="true"><when>
     <math>$mapZeros[1][1], $mapZeros[2][1], $mapZeros[3][1]</math> = <math>$point_z1, $point_z2, $point_z3</math>
   </when></award>
@@ -345,7 +342,7 @@ Use the factored form of <m>f(x)</m> given at the beginning.
 </p>
 
 <p>
-Transform the curve so that it approximates the graph of <m>f(x)</m>.  Click each point to reveal handles that you can drag to change the direction of the curve.  To be correct, the <copy prop="styleDescriptionWithNoun" source="mapCrits[1][1]" />s (and no other points) must be critical points of the graph and the graph must increase and decrease in the correct intervals.
+Transform the curve so that it approximates the graph of <m>f(x)</m>. Click each point to reveal handles that you can drag to change the direction of the curve. To be correct, the $(mapCrits[1][1].styleDescriptionWithNoun)s (and no other points) must be critical points of the graph and the graph must increase and decrease in the correct intervals.
 <answer disabled="not $showCurve">
 <award matchPartial="true"><when>
 <boolean>$control1 = $controlCorrect1</boolean> and 

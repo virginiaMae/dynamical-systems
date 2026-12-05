@@ -5,8 +5,10 @@ Doenet-Sync-NumVariants: 1
 Doenet-Sync-Hash: 188e107d667f88dc
 -->
 <title>The tangent line as a linear approximation</title>
-<p><ref>Video</ref> | <ref>Transcript</ref></p>
-<description>
+<p>
+  <ref to="doenet:7PsyrDkeThRuBzRJ25r2pg">Video</ref> |
+  <ref to="doenet:7PtHXcQW6ofyPDuhrStoBT">Transcript</ref>
+</p><description>
 How the tangent line to the graph of a function is a linear approximation to the function close by the tangent point.
 </description>
 

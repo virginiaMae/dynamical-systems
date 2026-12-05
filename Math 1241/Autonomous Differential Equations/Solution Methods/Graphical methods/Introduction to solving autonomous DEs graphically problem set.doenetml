@@ -28,8 +28,160 @@ Introduction to solving autonomous DEs graphically
   <variantControl numVariants="1" />
   <title>Introductory questions</title>
 
-  <copy uri="doenet:activityId=7YffsGVtwCeEQQRte8S6YM" name="pretest" />
+  <group name="pretest">
+    <p>We'd like to analyze the continuous dynamical system (or differential equation)
+    <me>\frac{dv}{dt} = <function variables="v" name="f">v^3-5v^2-8v+12</function>,</me>
+    where the function <m>f(v) = $f</m> is graphed below.
+    </p>
 
+    <graph name="vWithf" size="large" aspectRatio="2" xmin="-4" xmax="8" ymin="-40" ymax="40" fixAxes="true">
+  <xLabel><m>v</m></xLabel>
+  <yLabel><m>v'</m></yLabel>
+<function name="fCopy" extend="$f" styleNumber="2" />
+
+</graph>
+
+    <p>Answer the following questions on your own.</p>
+
+    <p>If <m>v(t)</m> is a solution to the differential equation and you know that at time <m>t=3</m> the value of the solution is <m>v(3)=5</m>, what can you conclude about the solution <m>v(t)</m> at the moment <m>t=3</m>?
+    <answer showcorrectness="false">
+      <choiceInput>
+        <choice>The solution <m>v(t)</m> must be increasing at <m>t=3</m>.</choice>
+        <choice credit="1">The solution <m>v(t)</m> must be decreasing at <m>t=3</m>.</choice>
+        <choice>The solution <m>v(t)</m> must be not changing at <m>t=3</m>.</choice>
+        <choice>We don't have enough information to know if <m>v(t)</m> is increasing, decreasing, or not changing at <m>t=3</m>. </choice>
+        <choice>I don't know.</choice>
+      </choiceInput>
+    </answer>
+    </p>
+    <p>If <m>v(t)</m> is a solution to the differential equation and you know that at time <m>t=2</m> the value of the solution is <m>v(2)=0</m>, what can you conclude about the solution <m>v(t)</m> at the moment <m>t=2</m>?
+    <answer showcorrectness="false">
+    <choiceInput>
+    <choice credit="1">The solution <m>v(t)</m> must be increasing at <m>t=2</m>.</choice>
+    <choice>The solution <m>v(t)</m> must be decreasing at <m>t=2</m>.</choice>
+    <choice>The solution <m>v(t)</m> must be not changing at <m>t=2</m>.</choice>
+    <choice>We don't have enough information to know if <m>v(t)</m> is increasing, decreasing, or not changing at <m>t=2</m>. </choice>
+    <choice>I don't know.</choice>
+  </choiceInput>
+</answer>
+</p>
+
+<p>If <m>v(t)</m> is a solution to the differential equation and you know that at time <m>t=1</m> the solution <m>v(t)</m> is not changing, what are some possible values of <m>v(1)</m>?  If you are not sure, you can leave one or more answer blanks empty.</p>
+<p><m>v(1)=</m> <mathInput name="zero1" />,  <m>v(1)=</m> <mathInput name="zero2" />, or <m>v(1)=</m> <mathInput name="zero3" />.
+<answer showcorrectness="false">
+  <award unorderedCompare="true" matchPartial="true" referencesAreResponses="$zero1 $zero2 $zero3">
+    <when>
+      ($zero1, $zero2, $zero3)
+      =
+      (-2, 1, 6)
+    </when>
+  </award>
+</answer>
+</p>
+
+
+<p>The following are representations of the <m>v</m> state line that show for what values of <m>v(t)</m> is the solution increasing, decreasing or not changing.  Values of <m>v(t)</m> where <m>v(t)</m> is not changing are shown by <pluralize basedOnNumber="2"><text extend="$vAxisA._point1.styleDescriptionWithNoun" /></pluralize>.  Rightward arrows indicate values of <m>v(t)</m> where <m>v(t)</m> is increasing; leftward arrows indicate where <m>v(t)</m> is decreasing.  Length of each arrow indicates the speed of <m>v(t)</m>.</p>
+
+<p>Select which phase line best represents the state line for the solution <m>v(t)</m> of the above differential equation. (Click the radio button to make sure the your desired option is selected.)</p>
+
+<answer showcorrectness="false">
+  <choiceInput>
+
+    <choice>
+      A:
+      <graph size="large" aspectRatio="4" xmin="-4" xmax="8" ymin="-1" ymax="1" displayyaxis="false" name="vAxisA" fixAxes="true">
+        <xLabel><m>v</m></xLabel>
+      <line stylenumber="4" fixed="true" draggable="false">y=0</line>
+
+      <point draggable="false" styleNumber="3">(-2, 0)</point>
+      <point draggable="false" styleNumber="3">(1, 0)</point>
+      <point draggable="false" styleNumber="3">(6, 0)</point>
+      <vector draggable="false" tail="(-4.0, 0)" displacement="(1,0)" />
+      <vector draggable="false" tail="(-2.7, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(-1.3, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(0, 0)" displacement="(-1,0)" />
+      <vector draggable="false" tail="(0.8, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(1.3, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(2.5, 0)" displacement="(1.5,0)" />
+      <vector draggable="false" tail="(5, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(6.7, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(7.9, 0)" displacement="(-1.0,0)" />
+
+      </graph>
+      <p><nbsp /></p>
+    </choice>
+
+    <choice credit="1">
+      B:
+      <graph size="large" aspectRatio="4" xmin="-4" xmax="8" ymin="-1" ymax="1" displayyaxis="false" name="vAxisB" fixAxes="true">
+        <xLabel><m>v</m></xLabel>
+      <line stylenumber="4" fixed="true" draggable="false">y=0</line>
+
+      <point draggable="false" styleNumber="3">(-2, 0)</point>
+      <point draggable="false" styleNumber="3">(1, 0)</point>
+      <point draggable="false" styleNumber="3">(6, 0)</point>
+      <vector draggable="false" tail="(-3.0, 0)" displacement="(-1,0)" />
+      <vector draggable="false" tail="(-2.2, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(-1.8, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(-1, 0)" displacement="(1,0)" />
+      <vector draggable="false" tail="(0.3, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(1.8, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(4, 0)" displacement="(-1.5,0)" />
+      <vector draggable="false" tail="(5.5, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(6.2, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(6.9, 0)" displacement="(1.0,0)" />
+
+      </graph>
+      <p><nbsp /></p>
+    </choice>
+
+    <choice>
+    C:
+    <graph size="large" aspectRatio="4" xmin="-4" xmax="8" ymin="-1" ymax="1" displayyaxis="false" name="vAxis2" fixAxes="true">
+      <xLabel><m>v</m></xLabel>
+
+      <line stylenumber="4" fixed="true" draggable="false">y=0</line>
+
+      <point draggable="false" styleNumber="3">(-0.8, 0)</point>
+      <point draggable="false" styleNumber="3">(4, 0)</point>
+      <vector draggable="false" tail="(-3.5, 0)" displacement="(1.5,0)" />
+      <vector draggable="false" tail="(-1.8, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(0, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(2, 0)" displacement="(-1.5,0)" />
+      <vector draggable="false" tail="(3.5, 0)" displacement="(-0.5,0)" />
+      <vector draggable="false" tail="(4.5, 0)" displacement="(0.5,0)" />
+      <vector draggable="false" tail="(6, 0)" displacement="(1.5,0)" />
+
+      </graph>
+        <p><nbsp /></p>
+      </choice>
+
+      <choice>
+      D:
+      <graph size="large" aspectRatio="4" xmin="-4" xmax="8" ymin="-1" ymax="1" displayyaxis="false" name="vAxis3" fixAxes="true">
+      <xLabel><m>v</m></xLabel>
+
+        <line stylenumber="4" fixed="true" draggable="false">y=0</line>
+
+        <point draggable="false" styleNumber="3">(-0.8, 0)</point>
+        <point draggable="false" styleNumber="3">(4, 0)</point>
+        <vector draggable="false" tail="(-2, 0)" displacement="(-1.5,0)" />
+        <vector draggable="false" tail="(-1.3, 0)" displacement="(-0.5,0)" />
+        <vector draggable="false" tail="(-0.5, 0)" displacement="(0.5,0)" />
+        <vector draggable="false" tail="(0.5, 0)" displacement="(1.5,0)" />
+        <vector draggable="false" tail="(3, 0)" displacement="(0.5,0)" />
+        <vector draggable="false" tail="(5, 0)" displacement="(-0.5,0)" />
+        <vector draggable="false" tail="(7.5, 0)" displacement="(-1.5,0)" />
+
+      </graph>
+        <p><nbsp /></p>
+      </choice>
+
+      <choice>E: I don't know.</choice>
+    </choiceInput>
+
+  </answer>
+</group>
 </section>
   
 
@@ -89,7 +241,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
     
     <p>We are particularly interested in the sign of the rate of change of <m>u</m> so that we can determine if <m>u</m> is increasing or decreasing.  The above calculation showed that whenever <m>u(t)</m> is 2, the rate of change of <m>u(t)</m> is 
     <answer inline="true">
-      <choiceInput randomizeOrder="true">
+      <choiceInput shuffleOrder="true">
       <choice credit="1">positive</choice>
       <choice>negative</choice>
       <choice>zero</choice>
@@ -97,7 +249,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
     </answer>.
     We conclude that whenever <m>u(t)</m> is 2, the solution <m>u(t)</m> must be 
     <answer inline="true">
-      <choiceInput randomizeOrder="true">
+      <choiceInput shuffleOrder="true">
       <choice credit="1">increasing</choice>
       <choice>decreasing</choice>
       <choice>not changing</choice>
@@ -155,13 +307,13 @@ By solving, we mean determine what u(t) looks like as a function of time, though
       </setup>
       <point hide="true" x="4" y="0.3" name="leftTail">
         
-          <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+          <attractTo threshold="0.1">$uaxis</attractTo>
         
       </point>
       <vector hide="true" fixed="true" name="leftDisplacement">(-1,0)</vector>
       <point hide="true" x="4" y="0.2" name="rightTail">
         
-          <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+          <attractTo threshold="0.1">$uaxis</attractTo>
         
       </point>
       <vector hide="true" fixed="true" name="rightDisplacement">(1,0)</vector>
@@ -222,21 +374,21 @@ By solving, we mean determine what u(t) looks like as a function of time, though
     
     
     <feedback condition="$uDecreaseArrow.submittedResponse1 = 0 and $uDecreaseArrow.submittedResponse3 > -3 and $uDecreaseArrow.submittedResponse2 &lt; 3">
-      <p>No, the arrow is in a region where <m>u(t)</m> is increasing.  For example, the tail of the arrow is at <m>u = <copy source="uDecreaseArrow" prop="submittedResponse2" displayDigits="4" /></m>, where the rate of change is <m>\frac{du}{dt} = <math displayDigits="4">1-$uDecreaseArrow.submittedResponse2^2/9</math> = 
+      <p>No, the arrow is in a region where <m>u(t)</m> is increasing.  For example, the tail of the arrow is at <m>u = <number displayDigits="4">$uDecreaseArrow.submittedResponse2</number></m>, where the rate of change is <m>\frac{du}{dt} = <math displayDigits="4">1-$uDecreaseArrow.submittedResponse2^2/9</math> =
       <evaluate forceSymbolic="true" simplify="true" displayDigits="4" function="$f" input="$uDecreaseArrow.submittedResponse2" />
       \gt 0
      </m>. 
      </p>
     </feedback>
     <feedback condition="$uDecreaseArrow.submittedResponse1 = 0 and $uDecreaseArrow.submittedResponse3 &lt;= -3 and $uDecreaseArrow.submittedResponse2 > -3">
-      <p>No, part of the arrow is in a region where <m>u(t)</m> is increasing.  The tail of the arrow is at <m>u = <copy source="uDecreaseArrow" prop="submittedResponse2" displayDigits="4" /></m>, where the rate of change is <m>\frac{du}{dt} = <math displayDigits="4">1-$uDecreaseArrow.submittedResponse2^2/9</math> = 
+      <p>No, part of the arrow is in a region where <m>u(t)</m> is increasing.  The tail of the arrow is at <m>u = <number displayDigits="4">$uDecreaseArrow.submittedResponse2</number></m>, where the rate of change is <m>\frac{du}{dt} = <math displayDigits="4">1-$uDecreaseArrow.submittedResponse2^2/9</math> =
       <evaluate forceSymbolic="true" simplify="true" displayDigits="4" function="$f" input="$uDecreaseArrow.submittedResponse2" />
       \gt 0
      </m>. 
      </p>
     </feedback>
     <feedback condition="$uDecreaseArrow.submittedResponse1 = 0 and $uDecreaseArrow.submittedResponse3 &lt; 3 and $uDecreaseArrow.submittedResponse2 >= 3">
-      <p>No, part of the arrow is in a region where <m>u(t)</m> is increasing. The head of the arrow is at <m>u = <copy source="uDecreaseArrow" prop="submittedResponse3" displayDigits="4" /></m>, where the rate of change is <m>\frac{du}{dt} = <math displayDigits="4">1-$uDecreaseArrow.submittedResponse3^2/9</math> = 
+      <p>No, part of the arrow is in a region where <m>u(t)</m> is increasing. The head of the arrow is at <m>u = <number displayDigits="4">$uDecreaseArrow.submittedResponse3</number></m>, where the rate of change is <m>\frac{du}{dt} = <math displayDigits="4">1-$uDecreaseArrow.submittedResponse3^2/9</math> =
       <evaluate forceSymbolic="true" simplify="true" displayDigits="4" function="$f" input="$uDecreaseArrow.submittedResponse3" />
       \gt 0
      </m>. 
@@ -294,12 +446,11 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
 <p>To get a fuller picture of where <m>u(t)</m> is increasing and where it is decreasing, we'd like to draw many arrows on the <m>u</m> state line showing the direction of movement.  We're going to use a trick to help us do that.  We'll add to the phase line a graphical representation of the rate of change.   We'll superimpose a plot of the rate of change <m>u'(t)</m> as a function of <m>u(t)</m>.</p>
 
-<p>According to the differential equation, the rate of change <m>\frac{du}{dt}</m> is <copy source="f" />.  We plot the rate of change by plotting the function <m>f(u) = <copy source="f" /></m>, shown by the <copy prop="styleDescription" source="uWithf.f" /> curve, on top of the <m>u</m> phase line.</p>
-
+<p>According to the differential equation, the rate of change <m>\frac{du}{dt}</m> is $f. We plot the rate of change by plotting the function <m>f(u) = $f</m>, shown by the $uWithf.fPlot.styleDescription curve, on top of the <m>u</m> phase line.</p>
 
 
 <graph name="uWithf" width="400" xmin="-6" xmax="6" ymin="-1" ymax="2" fixAxes="true"><xLabel>u</xLabel><yLabel>u'</yLabel>
-<copy name="f" source="f" stylenumber="2" />
+<function name="fPlot" extend="$f" styleNumber="2" />
 <line name="uaxis" stylenumber="4" fixed="true" draggable="false">y=0</line>
 
   <setup>
@@ -328,7 +479,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="sr1Tail" x="4" y="1">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
   <vector hide="true" name="srDisplacement" fixed="true">(0.5,0)</vector>
@@ -337,7 +488,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="sr2Tail" x="4" y="0.8">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
   <vector hide="true" name="sr1Displacement" fixed="true">(0.5,0)</vector>
@@ -347,7 +498,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="lrTail" x="4" y="0.6">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
   <vector hide="true" name="lrDisplacement" fixed="true">(1.5,0)</vector>
@@ -356,7 +507,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="ll1Tail" x="-1.5" y="1.5">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
   <vector hide="true" name="llDisplacement" fixed="true">(-1.5,0)</vector>
@@ -366,7 +517,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="ll2Tail" x="-1.5" y="1.3">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
 
@@ -375,7 +526,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="sl1Tail" x="-1.5" y="1.1">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
   <vector hide="true" name="slDisplacement" fixed="true">(-0.5,0)</vector>
@@ -385,7 +536,7 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 
   <point hide="true" name="sl2Tail" x="-1.5" y="0.9">
     
-      <attractTo threshold="0.1"><copy source="uaxis" /></attractTo>
+      <attractTo threshold="0.1">$uaxis</attractTo>
     
   </point>
 
@@ -410,9 +561,9 @@ By solving, we mean determine what u(t) looks like as a function of time, though
 </hint>
 
 <p>These two points, 
-<m>u = <copy prop="submittedResponse1" source="zeroVelocityPoints" includeUndefinedArrayEntries="true" /></m>
+<m>u = $zeroVelocityPoints.submittedResponse1</m>
 and
-<m>u = <copy prop="submittedResponse2" source="zeroVelocityPoints" includeUndefinedArrayEntries="true" /></m>,
+<m>u = $zeroVelocityPoints.submittedResponse2</m>,
 are called equilibria of the dynamical system, as they correspond to two solutions where <m>u(t)</m> never changes.  
 </p>
 
@@ -756,15 +907,15 @@ to reveal four arrows.  Notice that two of the arrows are longer than the other 
 
   <line name="uaxis" stylenumber="4" fixed="true" draggable="false">y=0</line>
 
-  <point extend="$uWithf.E1" targetAttributesToIgnore="" />
-  <point extend="$uWithf.E2" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.longRight" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.shortRight1" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.shortRight2" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.longLeft1" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.longLeft2" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.shortLeft1" targetAttributesToIgnore="" />
-  <vector extend="$uWithf.shortLeft2" targetAttributesToIgnore="" />
+  <point extend="$uWithf.E1" />
+  <point extend="$uWithf.E2" />
+  <vector extend="$uWithf.longRight" />
+  <vector extend="$uWithf.shortRight1" />
+  <vector extend="$uWithf.shortRight2" />
+  <vector extend="$uWithf.longLeft1" />
+  <vector extend="$uWithf.longLeft2" />
+  <vector extend="$uWithf.shortLeft1" />
+  <vector extend="$uWithf.shortLeft2" />
 
 </graph>
 
@@ -778,7 +929,7 @@ to reveal four arrows.  Notice that two of the arrows are longer than the other 
   <variantControl numVariants="1" />
   <title>Final questions</title>
   
-  <copy uri="doenet:activityId=7YffsGVtwCeEQQRte8S6YM" name="posttest" />
+  <group copy="$pretest" name="posttest" />
 
 </section>
   
